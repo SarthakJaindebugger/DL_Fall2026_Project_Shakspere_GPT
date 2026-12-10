@@ -1,0 +1,21 @@
+{
+ "selected_size": "medium",
+ "parameters": 10746624,
+ "spec": {
+  "n_layer": 6,
+  "n_head": 6,
+  "n_embd": 384,
+  "learning_rate": 0.0006,
+  "dropout": 0.15,
+  "weight_decay": 0.1,
+  "batch_size": 128,
+  "block_size": 128,
+  "max_steps": 1500
+ },
+ "val_loss": 1.4274744972432658,
+ "val_perplexity": 4.168159190597837,
+ "val_bpc": 2.0594103781683257,
+ "test_loss": 1.7201317729413441,
+ "test_perplexity": 5.5852644025051195,
+ "test_bpc": 2.4816255784980177
+}

@@ -1,0 +1,314 @@
+======================================================================
+Prompt: 'ROMEO:' | Strategy: Greedy
+----------------------------------------------------------------------
+ROMEO:
+I would not shall be so for the world.
+
+BENVOLIO:
+The sea of the people of the world,
+And the sea of the seat of the sea of the world,
+And the sea of the sea of the sea of the world,
+And the sea of the sea of the sea of the world,
+And the sea of the sea of the sea of the world,
+And the sea of the sea of the sea of the world,
+And the sea of the sea of the sea of the world,
+And the sea of the sea o
+
+======================================================================
+Prompt: 'ROMEO:' | Strategy: Temperature 0.5
+----------------------------------------------------------------------
+ROMEO:
+All the bride will be so, but by the boar
+Of the greatest against the happiness.
+
+KING RICHARD II:
+Why, then I have provoked thee to the way?
+
+QUEEN MARGARET:
+What ever have late made the sea of the king?
+
+GLOUCESTER:
+The earth of the children princess they have not known
+Their loves that they that move the which is all,
+And therefore their company of their heads
+In breathe son with their tears a
+
+======================================================================
+Prompt: 'ROMEO:' | Strategy: Temperature 0.8
+----------------------------------------------------------------------
+ROMEO:
+You have did sworn to lay be made the way
+Of that Oxford's gallory: but his unquit to be
+Your hoarestwices of himself a proud to him.
+
+GLOUCESTER:
+O help!
+What is the blood that Hermione that Bolingbroke?
+
+NORTHUMBERLAND:
+Thou liest me with a children like for this senator's law,
+Thou hast demotion'd and so did Coriolanus.
+
+FLORIZEL:
+No, good my Lord of York.
+
+KING EDWARD IV:
+Arm my lord, that I 
+
+======================================================================
+Prompt: 'ROMEO:' | Strategy: Temperature 1.0
+----------------------------------------------------------------------
+ROMEO:
+Yet before we will keep you that seem obey?
+
+CORIOLANUS:
+The haught of this usure, they can last,
+But consul.
+
+VOLUMNIA:
+In heavens, to that I command will, and it entends
+A late maids viting their points.
+
+WARWICK:
+No dispatch-humour child: therefore, let me learn
+In Bolingbroke should be demoted,
+And in one dry is allegiance, and hangs in his soul
+As for use thou thrust for treason! must when a
+
+======================================================================
+Prompt: 'ROMEO:' | Strategy: Top-k 40 (T=0.8)
+----------------------------------------------------------------------
+ROMEO:
+You have did sworn to lay be made the way
+Of that ready with hands: but he was her very wedge
+hoares with my father, and I mean the moof is here,
+His noble cause for the city at Hermione to thee
+Will married and self-work, and thus won him to cry his place,
+He's not known and grant to the Tower,
+Soldier, so when evils the time shows of his earth-old
+As for use the nuns, the son; and there's thy f
+
+======================================================================
+Prompt: 'First Citizen:\n' | Strategy: Greedy
+----------------------------------------------------------------------
+First Citizen:
+What is the country's death?
+
+CORIOLANUS:
+The gods do not so much a common of the world,
+The sense of the sea of the second of the world,
+And the sense of the second of the world be so
+The secret of the second of the world be the world.
+
+CAMILLO:
+I will not so so some soul that I have seen to see
+The sea of the second of the second of the world.
+
+LADY ANNE:
+What is the common man?
+
+GLOUCESTER:
+Wha
+
+======================================================================
+Prompt: 'First Citizen:\n' | Strategy: Temperature 0.5
+----------------------------------------------------------------------
+First Citizen:
+What is the world is the feast?
+
+CORIOLANUS:
+I am graced to the which that foul short.
+
+Second Servingman:
+I have said the more of the officer of the world
+Which is the neck that Hermione that the king's head
+With many of the present of his soul wines,
+Where he shall not do this death the world that
+Even his death is all the truth of his house.
+
+CLARENCE:
+What say my crown for the greatest that ha
+
+======================================================================
+Prompt: 'First Citizen:\n' | Strategy: Temperature 0.8
+----------------------------------------------------------------------
+First Citizen:
+What is Romeo?
+
+ANGELO:
+The time is thy beauty and ready their anger
+Which in his charters did him enjoy.
+
+DUCHESS OF YORK:
+When what to thy heart mark did but soir?
+
+EDWARD:
+And Hereford thou didst prove it was to live?
+
+DUKE OF YORK:
+Bring what is it like, my lord? what patient shall
+Is worthy to let Warwick do evil him.
+
+GREEN:
+And we have stood me the rest: know three I speak it.
+Where's thy f
+
+======================================================================
+Prompt: 'First Citizen:\n' | Strategy: Temperature 1.0
+----------------------------------------------------------------------
+First Citizen:
+What is Romeo?
+
+ANGELO:
+There is it?
+
+MENENIUS:
+Signiors that have been this usurp, to be determineed?
+Where are not to zo our towns, to that I command
+I like their eyes accessation, and by Saint Walt.
+Good Pray George of Neck.
+How fares my sovereign speak you love's knee?
+The gods hopes should that move-poor headed by the time,
+With cheering stone again; the execution
+Which sorrow is nothing eyes
+
+======================================================================
+Prompt: 'First Citizen:\n' | Strategy: Top-k 40 (T=0.8)
+----------------------------------------------------------------------
+First Citizen:
+What is Romeo?
+
+ANGELO:
+The time is thy beauty and ready their anger
+Which in his charters did him enjoy.
+
+DUCHESS OF YORK:
+When what to thy heart mark did but soir?
+
+EDWARD:
+And Hereford thou didst prove it was to live?
+
+DUKE OF YORK:
+Bring what is it like, my lord? what patient shall
+Is worthy to let Warwick do evil him.
+
+GREEN:
+And we have stood me the rest: know three I speak it.
+Where's thy f
+
+======================================================================
+Prompt: 'O God, O God!' | Strategy: Greedy
+----------------------------------------------------------------------
+O God, O God! what says you have said the world?
+
+GLOUCESTER:
+I have seen to the prince of the world,
+And then I will not speak to the prince.
+
+LADY ANNE:
+What says the state of the court?
+
+GLOUCESTER:
+What says the country's death?
+
+LADY ANNE:
+What is the country's death?
+
+LADY ANNE:
+The prince of the common with the sea of the world?
+
+GLOUCESTER:
+What says the country's death of the world?
+
+LADY ANNE:
+What i
+
+======================================================================
+Prompt: 'O God, O God!' | Strategy: Temperature 0.5
+----------------------------------------------------------------------
+O God, O God! when I have come to the feast
+That thou shalt be great the gates of this head
+And her bar at the feast of my face,
+And then he was from the heavens of dispatch'd,
+The bloody ladies of the sea, and look'd in the world:
+The wallow she comes of the hands of the world.
+I will not be so both to death and only so did.
+
+ROMEO:
+The trumpets of my measure is comfort
+To save the first of my soul which I ha
+
+======================================================================
+Prompt: 'O God, O God!' | Strategy: Temperature 0.8
+----------------------------------------------------------------------
+O God, O God!
+
+COMINIUS:
+O, we can so fear!
+
+COMINIUS:
+A gentleman.
+
+MENENIUS:
+I'll be gone.
+
+BRUTUS:
+We thank yet with my face, and zo our
+tongues of it.
+
+SICINIUS:
+You will in the neck. Taking it overth and the news
+Are absoluted no more.
+
+VOLUMNIA:
+I would have pleased them all.
+But therefore, my lord; my lord, and I have desired
+to them such a gentleman of the earth.
+
+CLARENCE:
+Why, I'll say he must not kn
+
+======================================================================
+Prompt: 'O God, O God!' | Strategy: Temperature 1.0
+----------------------------------------------------------------------
+O God, O God!
+
+COMINIUS:
+O, will you be stir a servant, and all rude you?
+
+Thus Citizen:
+Nurse, he that did!
+Have you no lady not come to hear them!
+
+Citizens:
+His noise, and is end.
+
+AUTOLYCUS:
+Alack the country's proclaim of else now, and thus, once,
+you are needless you love's nor open, and you think,
+to that move-poor hand in your ear doth was in
+him, which so enforced him mutinuateful arms.
+Long fit to ma
+
+======================================================================
+Prompt: 'O God, O God!' | Strategy: Top-k 40 (T=0.8)
+----------------------------------------------------------------------
+O God, O God!
+
+COMINIUS:
+O, we can so fear!
+
+COMINIUS:
+A gentleman.
+
+MENENIUS:
+I'll be gone.
+
+BRUTUS:
+We thank yet with my face, and when he owes
+My fair conceival to the beggar that hang the world.
+Go to her to the house of Buckingham,
+She like a crowny preparation, why he's not known,
+This deserves should that move not when evil so,
+Still she cannot deny to London with
+The womb crupt of one of his shadow you
